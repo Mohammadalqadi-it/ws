@@ -1,0 +1,7 @@
+{
+  "name": "jard-server",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^5.1.0" }
+}
